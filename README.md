@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/student-omprakash/60-problems-challenge-pep/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [0564-find-the-closest-palindrome](https://github.com/student-omprakash/60-problems-challenge-pep/tree/master/0564-find-the-closest-palindrome) |
 | [0062-unique-paths](https://github.com/student-omprakash/60-problems-challenge-pep/tree/master/0062-unique-paths) |
+| [3536-maximum-product-of-two-digits](https://github.com/student-omprakash/60-problems-challenge-pep/tree/master/3536-maximum-product-of-two-digits) |
 ## Simulation
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/student-omprakash/60-problems-challenge-pep/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/student-omprakash/60-problems-challenge-pep/tree/master/1096-brace-expansion-ii) |
+| [3536-maximum-product-of-two-digits](https://github.com/student-omprakash/60-problems-challenge-pep/tree/master/3536-maximum-product-of-two-digits) |
 ## Binary Search
 |  |
 | ------- |
